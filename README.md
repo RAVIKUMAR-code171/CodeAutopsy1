@@ -1,3 +1,4 @@
+
 <div align="center">
   <img src="./public/codeautopsy-logo1.png" alt="CodeAutopsy Logo" width="80" height="80" />
   <h1>CodeAutopsy</h1>
@@ -11,12 +12,12 @@
     <img src="https://codeautopsy-lyart.vercel.app/api/badge?repo=RAVIKUMAR-code171/codeautopsy1&v=1" alt="CodeAutopsy Health" />
   </a>
 
-<br/><br/>
-<br/>
-<a href="https://codeautopsy-lyart.vercel.app">
-<img src="https://img.shields.io/badge/⚡ Try it Live — codeautopsy--lyart.vercel.app-%230b1120?style=for-the-badge&logoColor=white" />
-</a>
-<br/>
+  <br/><br/>
+  <br/>
+  <a href="https://codeautopsy-lyart.vercel.app">
+  <img src="https://img.shields.io/badge/⚡ Try it Live — codeautopsy--lyart.vercel.app-%230b1120?style=for-the-badge&logoColor=white" />
+  </a>
+  <br/>
 
 </div>
 
@@ -28,14 +29,14 @@ Understanding a large unfamiliar codebase takes hours. Reviewing a PR without kn
 
 Six analysis modules run on every repository:
 
-| Module                | What it does                                                                                                 |
+| Module | What it does |
 | --------------------- | ------------------------------------------------------------------------------------------------------------ |
-| **Blueprint Map**     | Interactive dependency graph with 3 visualization modes — dependency flow, folder structure, codebase weight |
-| **Risk Radar**        | Finds articulation points, bridge edges, circular dependencies, and orphaned code                            |
-| **Diagnostic Engine** | CFG analysis for unreachable code, missing error handling, and infinite loops                                |
-| **PR Impact**         | Blast radius prediction before a change ships                                                                |
-| **Arch Insights**     | Ranks files by architectural influence using PageRank and betweenness centrality                             |
-| **Read Docs**         | Instant documentation and onboarding guide for any repo                                                      |
+| **Blueprint Map** | Interactive dependency graph with 3 visualization modes — dependency flow, folder structure, codebase weight |
+| **Risk Radar** | Finds articulation points, bridge edges, circular dependencies, and orphaned code |
+| **Diagnostic Engine** | CFG analysis for unreachable code, missing error handling, and infinite loops |
+| **PR Impact** | Blast radius prediction before a change ships |
+| **Arch Insights** | Ranks files by architectural influence using PageRank and betweenness centrality |
+| **Read Docs** | Instant documentation and onboarding guide for any repo |
 
 ---
 
@@ -46,9 +47,11 @@ Most "AI code analysis" tools dump a repository into an LLM and hope for the bes
 CodeAutopsy runs four deterministic layers before any AI call is made:
 
 **Layer 1 — Repository Parser**
+
 Downloads the whole repository at its latest commit in a single request (GitHub's tarball endpoint), falling back to per-file fetches if that fails. Filters noise intelligently — ignores `node_modules`, `dist`, lock files, binaries. Detects entry points from framework conventions (Next.js, Remix, SvelteKit, Python apps) and `package.json`.
 
 **Layer 2 — Static Analysis Engine**
+
 This is where the real work happens. Regex parsing extracts static imports, dynamic `import()`, `require()` and Python imports across the codebase. Imports are resolved with `tsconfig`/`jsconfig` path aliases (including `extends` and per-package configs in monorepos) and workspace package names. Fan-in scores are computed to identify core utility modules. Files are ranked by architectural significance using Fan-in + Depth + Role weighting.
 
 The graph analysis uses:
@@ -61,9 +64,11 @@ The graph analysis uses:
 No AI is involved in this layer. The structural risks are real because the math is real.
 
 **Layer 3 — Structured AI Analysis**
+
 Only the top-ranked files reach the LLM — preventing "lost in the middle" degradation. Output is forced into a strict typed JSON schema for consistent rendering. PR diffs are pre-scanned locally for hardcoded secrets before anything reaches the AI. If secrets are found, risk assessments are physically overridden to HIGH RISK regardless of what the LLM returns.
 
 **Layer 4 — Infrastructure**
+
 Supabase PostgreSQL caching keyed by `repo_url + commit_sha + analysis_version`. Upstash Redis rate limiting (3 analyses/day without signing in, 5 signed in, 100 on Specialist). `@supabase/ssr` for stateless auth and private repo token injection.
 
 ---
@@ -171,7 +176,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: CodeAutopsy Architecture Sync
-        uses: Sidhant0707/codeautopsy-action@v1.0.0
+        uses: RAVIKUMAR-code171/codeautopsy-action@v1.0.0
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
 ```
@@ -180,19 +185,19 @@ jobs:
 
 ## Tech stack
 
-| Layer               | Technology                                       |
+| Layer | Technology |
 | ------------------- | ------------------------------------------------ |
-| Frontend            | Next.js (App Router), TailwindCSS, Framer Motion |
-| Graph Visualization | React Flow, D3.js                                |
-| 3D Replay           | three.js, React Three Fiber, drei                |
-| Code Sandboxes      | E2B                                              |
-| AI Analysis         | Groq — GPT-OSS 120B                              |
-| Repo Chat           | Groq — GPT-OSS 20B (free), 120B (Pro)            |
-| Data Fetching       | GitHub REST API, Git Trees API                   |
-| Database & Auth     | Supabase (PostgreSQL)                            |
-| Rate Limiting       | Upstash Redis                                    |
-| Diagrams            | Mermaid.js                                       |
-| Deployment          | Vercel                                           |
+| Frontend | Next.js (App Router), TailwindCSS, Framer Motion |
+| Graph Visualization | React Flow, D3.js |
+| 3D Replay | three.js, React Three Fiber, drei |
+| Code Sandboxes | E2B |
+| AI Analysis | Groq — GPT-OSS 120B |
+| Repo Chat | Groq — GPT-OSS 20B (free), 120B (Pro) |
+| Data Fetching | GitHub REST API, Git Trees API |
+| Database & Auth | Supabase (PostgreSQL) |
+| Rate Limiting | Upstash Redis |
+| Diagrams | Mermaid.js |
+| Deployment | Vercel |
 
 ---
 
@@ -248,12 +253,7 @@ Fork the repo, create a feature branch, open a PR. See `CONTRIBUTING.md` for arc
 
 ---
 
-## License
-
-MIT — see `LICENSE` for details.
-
 ---
 
 Customised and deployed by [Ravi Kumar](https://github.com/RAVIKUMAR-code171) · [LinkedIn](https://www.linkedin.com/in/ravi-kumar-11b326286/).  
-Forked from [Sidhant0707/codeautopsy](https://github.com/Sidhant0707/codeautopsy), originally created by Sidhant Kumar (MIT licensed).  
 [Live demo](https://codeautopsy-lyart.vercel.app)
