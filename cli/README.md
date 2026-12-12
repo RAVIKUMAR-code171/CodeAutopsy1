@@ -75,4 +75,4 @@ export CODEAUTOPSY_API_KEY=cak_your_key_here
 
 ## 👤 Author
 
-Developed by **Sidhant Kumar**
+Originally developed by **Sidhant Kumar** · customised by **Ravi Kumar**

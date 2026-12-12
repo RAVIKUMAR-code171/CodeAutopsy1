@@ -102,21 +102,21 @@ export default function AboutPage() {
 
             {}
             <div className="space-y-2">
-              <h3 className="text-2xl font-bold text-white tracking-tight">Sidhant Kumar</h3>
+              <h3 className="text-2xl font-bold text-white tracking-tight">Ravi Kumar</h3>
               <p className="text-slate-500 uppercase tracking-[0.2em] text-[10px] font-black bg-white/5 px-3 py-1 rounded-full inline-block">
-                B.Tech CSDS • GL Bajaj
+                B.Tech CSE • GL Bajaj
               </p>
               <p className="text-slate-400 text-sm max-w-sm mt-4 mx-auto leading-relaxed opacity-60 group-hover:opacity-100 transition-opacity">
-                Full-stack engineer specializing in AI-driven dev tools and codebase architecture.
+                Maintains this customised fork of CodeAutopsy, originally created by Sidhant Kumar (MIT licensed).
               </p>
             </div>
             
             {}
             <div className="flex gap-4 mt-8">
-              <a href="https://github.com/Sidhant0707" target="_blank" rel="noopener noreferrer" title="GitHub profile" aria-label="GitHub profile" className="p-3 rounded-xl bg-[#141414] border border-white/5 text-slate-500 hover:text-white hover:border-white/20 hover:bg-white/5 transition-all duration-300 transform hover:-translate-y-1">
+              <a href="https://github.com/RAVIKUMAR-code171" target="_blank" rel="noopener noreferrer" title="GitHub profile" aria-label="GitHub profile" className="p-3 rounded-xl bg-[#141414] border border-white/5 text-slate-500 hover:text-white hover:border-white/20 hover:bg-white/5 transition-all duration-300 transform hover:-translate-y-1">
                 <FaGithub className="w-5 h-5" />
               </a>
-              <a href="https://www.linkedin.com/in/sidhant07" target="_blank" rel="noopener noreferrer" title="LinkedIn profile" aria-label="LinkedIn profile" className="p-3 rounded-xl bg-[#141414] border border-white/5 text-slate-500 hover:text-white hover:border-white/20 hover:bg-white/5 transition-all duration-300 transform hover:-translate-y-1">
+              <a href="https://www.linkedin.com/in/ravi-kumar-11b326286/" target="_blank" rel="noopener noreferrer" title="LinkedIn profile" aria-label="LinkedIn profile" className="p-3 rounded-xl bg-[#141414] border border-white/5 text-slate-500 hover:text-white hover:border-white/20 hover:bg-white/5 transition-all duration-300 transform hover:-translate-y-1">
                 <FaLinkedin className="w-5 h-5" />
               </a>
             </div>

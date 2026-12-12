@@ -347,7 +347,7 @@ export default function PricingPage() {
             Cancel anytime · No hidden fees · Billed monthly via Razorpay
           </p>
           <a
-            href="https://github.com/Sidhant0707/codeautopsy"
+            href="https://github.com/RAVIKUMAR-code171/codeautopsy1"
             target="_blank" rel="noopener noreferrer"
             className="flex items-center gap-1.5 text-slate-700 hover:text-slate-400 text-[11px] transition-colors duration-200 cursor-pointer"
           >

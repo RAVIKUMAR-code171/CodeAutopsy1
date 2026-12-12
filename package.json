@@ -90,15 +90,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Sidhant0707/codeautopsy.git"
+    "url": "git+https://github.com/RAVIKUMAR-code171/codeautopsy1.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/Sidhant0707/codeautopsy/issues"
+    "url": "https://github.com/RAVIKUMAR-code171/codeautopsy1/issues"
   },
-  "homepage": "https://github.com/Sidhant0707/codeautopsy#readme",
+  "homepage": "https://github.com/RAVIKUMAR-code171/codeautopsy1#readme",
   "lint-staged": {
     "*.{js,jsx,ts,tsx}": [
       "eslint --fix"

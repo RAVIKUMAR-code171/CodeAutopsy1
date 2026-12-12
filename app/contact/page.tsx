@@ -2,7 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
-import { FaTwitter, FaLinkedin, FaEnvelope } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
 import { motion } from "framer-motion";
 
 const EXPO_OUT: [number, number, number, number] = [0.16, 1, 0.3, 1];
@@ -93,32 +93,32 @@ export default function ContactPage() {
             </p>
             {}
             <a
-              href="mailto:sidhantkumar0707@gmail.com"
+              href="mailto:kumarravi05022005@gmail.com"
               className="text-2xl md:text-3xl font-bold text-slate-200 group-hover:text-white transition-colors duration-300"
             >
-              sidhantkumar0707@gmail.com
+              kumarravi05022005@gmail.com
             </a>
           </div>
 
           {}
           <a
-            href="https://twitter.com/SiDHANT0707"
+            href="https://github.com/RAVIKUMAR-code171"
             target="_blank"
             rel="noopener noreferrer"
             className="glass-card p-8 rounded-2xl border border-white/5 hover:bg-white/[0.02] hover:border-white/20 transition-all duration-300 group flex flex-col items-center text-center"
           >
             <div className="w-12 h-12 rounded-full bg-[#141414] border border-white/5 flex items-center justify-center text-slate-400 mb-5 group-hover:text-slate-100 group-hover:border-slate-100/20 transition-all duration-300">
-              <FaTwitter className="w-5 h-5" />
+              <FaGithub className="w-5 h-5" />
             </div>
             <span className="font-bold text-lg text-slate-200 group-hover:text-white transition-colors duration-300">
-              Twitter (X)
+              GitHub
             </span>
-            <span className="text-slate-500 text-sm mt-1">@SiDHANT0707</span>
+            <span className="text-slate-500 text-sm mt-1">@RAVIKUMAR-code171</span>
           </a>
 
           {}
           <a
-            href="https://www.linkedin.com/in/sidhant07"
+            href="https://www.linkedin.com/in/ravi-kumar-11b326286/"
             target="_blank"
             rel="noopener noreferrer"
             className="glass-card p-8 rounded-2xl border border-white/5 hover:bg-white/[0.02] hover:border-white/20 transition-all duration-300 group flex flex-col items-center text-center"
@@ -129,7 +129,7 @@ export default function ContactPage() {
             <span className="font-bold text-lg text-slate-200 group-hover:text-white transition-colors duration-300">
               LinkedIn
             </span>
-            <span className="text-slate-500 text-sm mt-1">/in/sidhant07</span>
+            <span className="text-slate-500 text-sm mt-1">/in/ravi-kumar-11b326286</span>
           </a>
         </motion.div>
       </motion.div>

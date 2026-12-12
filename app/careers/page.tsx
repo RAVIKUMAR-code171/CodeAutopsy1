@@ -195,7 +195,7 @@ export default function CareersPage() {
           </h3>
           <p className="text-slate-500 text-sm mb-8">
             We&rsquo;re always looking for talented hackers. Send your GitHub
-            and a brief intro to sidhantkumar0707@gmail.com
+            and a brief intro to kumarravi05022005@gmail.com
           </p>
           <Link
             href="/contact"

@@ -3,8 +3,7 @@ import { SupabaseClient } from "@supabase/supabase-js";
 export const AI_FREE_LIMIT = 3;
 
 const ADMIN_EMAILS = [
-  "sidhantkumar431@gmail.com",
-  "sidhantkumar0707@gmail.com",
+  "kumarravi05022005@gmail.com",
 ];
 
 export async function getAiUsageCount(

@@ -1,8 +1,7 @@
 // lib/constants.ts
 
 export const ADMIN_EMAILS = [
-  "sidhantkumar431@gmail.com",
-  "sidhantkumar0707@gmail.com",
+  "kumarravi05022005@gmail.com",
 ];
 
 export const FREE_DAILY_LIMIT      = 5;

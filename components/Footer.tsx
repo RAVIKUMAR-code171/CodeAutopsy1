@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
-import { FaXTwitter } from "react-icons/fa6";
 
 export default function Footer() {
   return (
@@ -70,19 +69,14 @@ export default function Footer() {
             <div className="flex flex-wrap gap-3 sm:gap-4">
               {[
                 {
-                  name: "X (Twitter)",
-                  Icon: FaXTwitter,
-                  href: "https://x.com/SiDHANT0707",
-                },
-                {
                   name: "GitHub",
                   Icon: FaGithub,
-                  href: "https://github.com/Sidhant0707",
+                  href: "https://github.com/RAVIKUMAR-code171",
                 },
                 {
                   name: "LinkedIn",
                   Icon: FaLinkedin,
-                  href: "https://www.linkedin.com/in/sidhant07",
+                  href: "https://www.linkedin.com/in/ravi-kumar-11b326286/",
                 },
               ].map((social, i) => (
                 <a

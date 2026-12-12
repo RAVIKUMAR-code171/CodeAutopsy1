@@ -7,8 +7,8 @@
   <img src="https://img.shields.io/badge/AI-Cerebras-orange?style=for-the-badge" alt="Powered by Cerebras" />
   <img src="https://img.shields.io/badge/Marketplace-GitHub_Action-2ea44f?style=for-the-badge&logo=github" alt="GitHub Action" />
   <br/>
-  <a href="https://codeautopsy-lyart.vercel.app/analyze?repo=Sidhant0707/codeautopsy">
-    <img src="https://codeautopsy-lyart.vercel.app/api/badge?repo=Sidhant0707/codeautopsy&v=1" alt="CodeAutopsy Health" />
+  <a href="https://codeautopsy-lyart.vercel.app/analyze?repo=RAVIKUMAR-code171/codeautopsy1">
+    <img src="https://codeautopsy-lyart.vercel.app/api/badge?repo=RAVIKUMAR-code171/codeautopsy1&v=1" alt="CodeAutopsy Health" />
   </a>
 
 <br/><br/>
@@ -199,8 +199,8 @@ jobs:
 ## Running locally
 
 ```bash
-git clone https://github.com/Sidhant0707/codeautopsy
-cd codeautopsy
+git clone https://github.com/RAVIKUMAR-code171/codeautopsy1
+cd codeautopsy1
 npm install
 ```
 
@@ -254,5 +254,6 @@ MIT — see `LICENSE` for details.
 
 ---
 
-Built by [Sidhant Kumar](https://github.com/Sidhant0707) — CS student at GLBITM, Greater Noida.  
-[LinkedIn](https://linkedin.com/in/sidhant07) · [Live demo](https://codeautopsy-lyart.vercel.app)
+Customised and deployed by [Ravi Kumar](https://github.com/RAVIKUMAR-code171) · [LinkedIn](https://www.linkedin.com/in/ravi-kumar-11b326286/).  
+Forked from [Sidhant0707/codeautopsy](https://github.com/Sidhant0707/codeautopsy), originally created by Sidhant Kumar (MIT licensed).  
+[Live demo](https://codeautopsy-lyart.vercel.app)

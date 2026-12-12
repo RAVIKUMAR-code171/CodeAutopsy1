@@ -43,7 +43,6 @@ export const metadata: Metadata = {
     title: "CodeAutopsy | Dissect Any Codebase",
     description:
       "Understand any codebase in minutes. AI-powered visual architecture and execution flows.",
-    creator: "@Sidhant07",
     images: ["/og-image.png"],
   },
 };
@@ -78,8 +77,8 @@ export default function RootLayout({
               },
               author: {
                 "@type": "Person",
-                name: "Sidhant Kumar",
-                url: "https://sidcore.in",
+                name: "Ravi Kumar",
+                url: "https://veerzone.in",
               },
             }),
           }}
